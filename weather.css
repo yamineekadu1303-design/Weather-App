@@ -1,0 +1,65 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #6dd5fa, #2980b9);
+  color: #fff;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.weather-container {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 2rem 3rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  width: 320px;
+  text-align: center;
+}
+input[type="text"] {
+  width: 80%;
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: none;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+button {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #fff;
+  color: #2980b9;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+button:hover {
+  background: #d9eefa;
+}
+.weather-info {
+  margin-top: 1rem;
+}
+.temp {
+  font-size: 3rem;
+  font-weight: 700;
+}
+.description {
+  font-style: italic;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+.details {
+  display: flex;
+  justify-content: space-around;
+  font-size: 0.9rem;
+}
+.details div {
+  margin-top: 0.5rem;
+}
+.error {
+  color: #ff6b6b;
+  margin-top: 1rem;
+  font-weight: bold;
+}
